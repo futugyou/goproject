@@ -9,12 +9,12 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.0
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.4
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.3
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.351.0
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.69.2
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.2
-	github.com/aws/aws-sdk-go-v2/service/efs v1.51.8
+	github.com/aws/aws-sdk-go-v2/service/efs v1.52.0
 	github.com/aws/aws-sdk-go-v2/service/iam v1.68.2
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0
 	github.com/aws/aws-sdk-go-v2/service/servicediscovery v1.50.2
 	github.com/aws/aws-sdk-go-v2/service/ssm v1.84.2
 	github.com/chidiwilliams/flatbson v0.3.0
