@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.4
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.3
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.351.0
-	github.com/aws/aws-sdk-go-v2/service/ecr v1.69.2
+	github.com/aws/aws-sdk-go-v2/service/ecr v1.70.0
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.2
 	github.com/aws/aws-sdk-go-v2/service/efs v1.52.0
 	github.com/aws/aws-sdk-go-v2/service/iam v1.68.2
