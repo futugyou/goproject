@@ -29,8 +29,8 @@ github.com/aws/aws-sdk-go-v2/service/ecr v1.70.1 h1:Zg4cG/lznkw+sBL9UBVW4PnEVsUW
 github.com/aws/aws-sdk-go-v2/service/ecr v1.70.1/go.mod h1:aZirEDilPQxdRTENsxePi9ZV2H6KcyZJg8aJhQNP7H8=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3 h1:R59Acpk4hghRLi6eOx1IYiNYBM+JcwFZ6zFG+x2HqbE=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3/go.mod h1:KITKukkDG+rBj9Y+c4YXkvwUBiNM6wjYBJzCXNm+1Og=
-github.com/aws/aws-sdk-go-v2/service/efs v1.52.1 h1:tW+u0AatytrRMTpWuYspruJEY2VGVEMHcBq07voSDuU=
-github.com/aws/aws-sdk-go-v2/service/efs v1.52.1/go.mod h1:b+be7gv6fFt/gsw709moLa6RLErQY2WCdJk8eKKMxlA=
+github.com/aws/aws-sdk-go-v2/service/efs v1.53.0 h1:67mwPXjMHOlhoxleLWNSoGN7lLg7cJmZJUhJI/2wR/4=
+github.com/aws/aws-sdk-go-v2/service/efs v1.53.0/go.mod h1:b+be7gv6fFt/gsw709moLa6RLErQY2WCdJk8eKKMxlA=
 github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.65.3 h1:n/JOxF53cGWesGMmvgpDprGA2sW6oDx2cFHa6kikZfw=
 github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.65.3/go.mod h1:hG6wKC1FJdtVKipImxQ5/imvwhUtfbDXm7kCmyiCWxw=
 github.com/aws/aws-sdk-go-v2/service/iam v1.69.0 h1:BbiVieRPbvs/5C6LNdEGc0IdvOUD5yUwIpgrS9UJL8I=
