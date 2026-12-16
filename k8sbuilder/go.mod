@@ -3,7 +3,7 @@ module github.com/futugyousuzu/k8sbuilder
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	github.com/robfig/cron v1.2.0
 	k8s.io/api v0.37.4
