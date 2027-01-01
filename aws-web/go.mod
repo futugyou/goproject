@@ -3,43 +3,43 @@ module github.com/futugyousuzu/goproject/awsgolang
 go 1.25
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.2
-	github.com/aws/aws-sdk-go-v2/config v1.34.3
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
-	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.3
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.1
-	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0
-	github.com/aws/aws-sdk-go-v2/service/ecr v1.72.3
-	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.2
-	github.com/aws/aws-sdk-go-v2/service/efs v1.55.3
-	github.com/aws/aws-sdk-go-v2/service/iam v1.72.3
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
-	github.com/aws/aws-sdk-go-v2/service/servicediscovery v1.52.3
-	github.com/aws/aws-sdk-go-v2/service/ssm v1.86.3
+	github.com/aws/aws-sdk-go-v2 v1.51.3
+	github.com/aws/aws-sdk-go-v2/config v1.34.4
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.4
+	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.4
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.2
+	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.4
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.1
+	github.com/aws/aws-sdk-go-v2/service/ecr v1.72.4
+	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.3
+	github.com/aws/aws-sdk-go-v2/service/efs v1.55.4
+	github.com/aws/aws-sdk-go-v2/service/iam v1.72.4
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.4
+	github.com/aws/aws-sdk-go-v2/service/servicediscovery v1.52.4
+	github.com/aws/aws-sdk-go-v2/service/ssm v1.86.4
 	github.com/chidiwilliams/flatbson v0.3.0
 	github.com/futugyou/extensions v0.0.0-00010101000000-000000000000
 	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
 )
 
-require github.com/aws/aws-sdk-go-v2/service/configservice v1.78.3
+require github.com/aws/aws-sdk-go-v2/service/configservice v1.78.4
 
-require github.com/aws/aws-sdk-go-v2/service/route53 v1.76.2
+require github.com/aws/aws-sdk-go-v2/service/route53 v1.76.3
 
-require github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.3
+require github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.4
 
-require github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.3
+require github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.4
 
-require github.com/aws/aws-sdk-go-v2/service/iot v1.86.3
+require github.com/aws/aws-sdk-go-v2/service/iot v1.86.4
 
 require (
-	github.com/aws/aws-sdk-go-v2/service/iotdataplane v1.44.3
+	github.com/aws/aws-sdk-go-v2/service/iotdataplane v1.44.4
 	go.mongodb.org/mongo-driver v1.17.10
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/service/signin v1.16.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.4 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dgryski/go-rendezvous v0.0.0-20200823014737-9f7001d12a5f // indirect
 	github.com/dlclark/regexp2 v1.11.5 // indirect
@@ -48,20 +48,20 @@ require (
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2 // indirect
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.17 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.20 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.21 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.20 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.41.3 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.57.3 // indirect
-	github.com/aws/smithy-go v1.32.0 // indirect
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3 // indirect
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.21 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.21 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.21 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.21 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.4 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.4 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.4 // indirect
+	github.com/aws/smithy-go v1.33.0 // indirect
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.0 // indirect
 	github.com/goccy/go-json v0.10.5 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
